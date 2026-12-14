@@ -4,5 +4,4 @@ pydantic
 pandas
 joblib
 scikit-learn
-streamlit
 numpy
